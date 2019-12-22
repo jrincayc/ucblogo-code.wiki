@@ -1,3 +1,5 @@
+These are not complete, but are currently hints to the developers on how to create the packages.
+
 # MacOS
 
 ```
@@ -12,4 +14,34 @@ make -j7
 
 ./configure --prefix=$HOME/ucblogo_install --with-wx-config=$HOME/wxWidgets-3.0.4/build-cocoa-static/wx-config
 make ucblogo.dmg
+```
+
+# Windows
+
+Get Mingw:
+http://mingw.org
+
+Get Windows git:
+https://git-scm.com/download/win
+
+Get wxWidgets 3.0.4
+https://www.wxwidgets.org/
+
+unzip or untar (note that unzip needs to be in a wxWidgets-3.0.4 directory)
+
+This patch is needed to compile wxWidgets with newer GCC
+https://github.com/wxWidgets/wxWidgets/commit/e831ef4f3a8bd438bb3b9c7504bb6a144b0b7985
+
+```
+cd wxWidgets-3.0.4
+cd build/msw
+	
+mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release clean
+
+mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release
+```
+
+```
+#cd to_ucblogo
+mingw32-make -f makefile.msys ucblogo.zip
 ```
