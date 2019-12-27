@@ -43,5 +43,9 @@ mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release
 
 ```
 #cd to_ucblogo
-mingw32-make -f makefile.msys ucblogo.zip
+git clean -x -d -f .
+mingw32-make -f makefile.msys git.c
+mingw32-make -f makefile.msys install_win
 ```
+Run Inno Setup 6 on inno/ucblogo.iss and compile the ucblogoXXsetup.exe 
+
