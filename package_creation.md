@@ -49,3 +49,18 @@ mingw32-make -f makefile.msys install_win
 ```
 Run Inno Setup 6 on inno/ucblogo.iss and compile the ucblogoXXsetup.exe 
 
+
+# Sanity Checks
+
+Check logo:
+
+```
+repeat 6 [fd 20 rt 60]
+```
+
+Test that the libraries are loading:
+
+```
+cslsload "mines 
+mines
+```
