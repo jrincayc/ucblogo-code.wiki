@@ -14,6 +14,8 @@ make -j7
 
 ./configure --prefix=$HOME/ucblogo_install --with-wx-config=$HOME/wxWidgets-3.0.4/build-cocoa-static/wx-config
 make ucblogo.dmg
+
+#Note that to generate this on a mac without autoconf, the make dist-gzip should be used on a computer with autoconf to generate a tar.gz
 ```
 
 # Windows
