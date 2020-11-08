@@ -66,3 +66,13 @@ Test that the libraries are loading:
 cslsload "mines 
 mines
 ```
+
+Test that tests work:
+
+```
+./configure --enable-objects
+make
+../ucblogo UnitTests.lg
+
+RunAll
+```
