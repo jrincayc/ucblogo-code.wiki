@@ -13,5 +13,6 @@ Authors:
 * Hrvoje Blazevic (Emacs logo-mode)
 * Alexey-Slyusar https://github.com/Alexey-Slyusar
 * András Páhi https://github.com/pahihu
+* Dan Malec https://github.com/dmalec
 
 [Package Creation Notes](package_creation)
