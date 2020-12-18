@@ -1,5 +1,19 @@
 These are not complete, but are currently hints to the developers on how to create the packages.
 
+# Tar.gz
+
+```
+git clean -x -d -f .
+autoreconf --install
+./configure --enable-gitid
+make dist
+#The rest are to add git.c
+make git.c
+tar -xvzf ucblogo-*.tar.gz
+cp git.c ucblogo-*/
+tar -cvzf ucblogo-*.tar.gz ucblogo-*/
+```
+
 # MacOS
 
 ```
