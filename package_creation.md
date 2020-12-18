@@ -17,8 +17,9 @@ tar -cvzf ucblogo-*.tar.gz ucblogo-*/
 # MacOS
 
 ```
-#Get wxWidgets 3.0.4 and untar
-
+#Get wxWidgets 3.0.5 and untar
+tar -xvjf Downloads/wxWidgets-3.0.5.tar.bz2
+cd wxWidgets-3.0.5/
 mkdir build-cocoa-static
 cd build-cocoa-static
 ../configure --enable-debug --disable-shared
@@ -26,7 +27,7 @@ make -j7
 
 #Get ucblogo
 
-./configure --prefix=$HOME/ucblogo_install --with-wx-config=$HOME/wxWidgets-3.0.4/build-cocoa-static/wx-config
+./configure --prefix=$HOME/ucblogo_install --with-wx-config=$HOME/wxWidgets-3.0.5/build-cocoa-static/wx-config
 make ucblogo.dmg
 
 #Note that to generate this on a mac without autoconf, the make dist-gzip should be used on a computer with autoconf to generate a tar.gz
