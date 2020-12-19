@@ -41,16 +41,13 @@ http://mingw.org
 Get Windows git:
 https://git-scm.com/download/win
 
-Get wxWidgets 3.0.4
+Get wxWidgets 3.0.5
 https://www.wxwidgets.org/
 
-unzip or untar (note that unzip needs to be in a wxWidgets-3.0.4 directory)
-
-This patch is needed to compile wxWidgets with newer GCC
-https://github.com/wxWidgets/wxWidgets/commit/e831ef4f3a8bd438bb3b9c7504bb6a144b0b7985
+unzip or untar (note that unzip needs to be in a wxWidgets-3.0.5 directory)
 
 ```
-cd wxWidgets-3.0.4
+cd wxWidgets-3.0.5
 cd build/msw
 	
 mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release clean
@@ -59,10 +56,10 @@ mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release
 ```
 
 ```
-#cd to_ucblogo
-git clean -x -d -f .
-mingw32-make -f makefile.msys git.c
+#cd to_ucblogo made from the tar.gz
+mingw32-make -f makefile.msys clean
 mingw32-make -f makefile.msys install_win
+
 ```
 Run Inno Setup 6 on inno/ucblogo.iss and compile the ucblogoXXsetup.exe 
 
