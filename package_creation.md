@@ -57,7 +57,9 @@ mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release
 
 ```
 #cd to_ucblogo made from the tar.gz
-mingw32-make -f makefile.msys clean
+#mingw32-make -f makefile.msys clean
+rm libloc.c
+mingw32-make -f makefile.msys config.h
 mingw32-make -f makefile.msys install_win
 
 ```
