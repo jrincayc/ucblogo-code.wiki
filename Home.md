@@ -15,4 +15,8 @@ Authors:
 * András Páhi https://github.com/pahihu
 * Dan Malec https://github.com/dmalec
 
-[Package Creation Notes](package_creation)
+
+Topics:
+
+* [Package Creation Notes](package_creation)
+* [Using External Editors](using_external_editors)
