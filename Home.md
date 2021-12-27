@@ -14,6 +14,8 @@ Authors:
 * Alexey-Slyusar https://github.com/Alexey-Slyusar
 * András Páhi https://github.com/pahihu
 * Dan Malec https://github.com/dmalec
+* Norman Rasmussen https://github.com/normanr
+
 
 
 Topics:
